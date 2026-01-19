@@ -1,0 +1,8 @@
+projector_type: TransverseMercator
+vertical_datum: WGS84
+map_origin:
+  latitude: 31.892601599999978
+  longitude: 118.81710599999997
+  altitude: 0
+scale_factor: 0.9996
+
